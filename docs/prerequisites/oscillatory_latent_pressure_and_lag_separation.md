@@ -1,6 +1,6 @@
 # Oscillatory Latent Pressure and the Lag-Separation Operator
 
-**Prerequisites:** The Oscillating Mind Against Breakable Walls (finite □-operations at ω-depth), [FRAME-Density and the Demon Formalism](frame_density_and_demon_formalism.md) (Landauer cost Δ_τ), [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md) (compression ceiling), [Partial Observability](partial_observability.md) (agent offset from surface)
+**Prerequisites:** [The Oscillating Mind Against Breakable Walls](oscillating_mind_breakable_walls.md) (finite □-operations at ω-depth), [FRAME-Density and the Demon Formalism](frame_density_and_demon_formalism.md) (Landauer cost Δ_τ), [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md) (compression ceiling), [Partial Observability](partial_observability.md) (agent offset from surface)
 **Opens toward:** [Agentic Conditionality of Perspective-Bearing in Language Calculus](agentic_conditionality_perspective_bearing_language_calculus.md)  
 **Status:** FORM at = for oscillatory structure and separation operator; FRAME at = for empirical τ and α values
 

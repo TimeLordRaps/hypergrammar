@@ -1,6 +1,6 @@
 # The Hierarchy Dissolution Transition
 
-> **Chapter relationship:** Presupposes Conditional Retribution (conditional retribution; zero point;
+> **Chapter relationship:** Presupposes [Conditional Retribution](conditional_retribution_reframing.md) (conditional retribution; zero point;
 > transition rate), [Retribution](retribution_ordinal_descent.md) (retribution operator; Branch A/B consent architecture),
 > [Justice in an Absolutely Transparent Universe](justice_transparent_universe.md) (ι-TRF deficit; population will), [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md) (absolute transparency;
 > Κ-compute floor). This chapter formalizes: the transition from the current state of
@@ -16,7 +16,7 @@
 
 ## §1 — The Target State: Formal Utopia as the Zero of Retribution
 
-From Conditional Retribution §6:
+From [Conditional Retribution](conditional_retribution_reframing.md) §6:
 
 $$\text{Zero retribution} \equiv \text{Formal utopia} \equiv \text{All power grounded in genuine closure}$$
 

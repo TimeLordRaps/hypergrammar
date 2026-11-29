@@ -2,7 +2,7 @@
 
 > **Chapter relationship:** Presupposes [Three Axioms and Closure Clause](three_axioms_and_closure_clause.md) (ax-diff, ax-sim, ax-box), [Three Relations and Filtration](three_relations_and_filtration.md)
 > (relation filtration ~ ⊃ ≡ ⊃ =), [Meta-Closure](meta_closure.md), [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md)
-> (arc-length Δ_τ and the convergence trajectory), The Oscillating Mind Against Breakable Walls (oscillating mind; finite
+> (arc-length Δ_τ and the convergence trajectory), [The Oscillating Mind Against Breakable Walls](oscillating_mind_breakable_walls.md) (oscillating mind; finite
 > □-operations on ω-depth internal). Also connects to formal-ai Tier architecture
 > (Tier 0 → Tier 1 → Tier 2) described in the Formal Universality mode document.
 > The Maxwell's demon connection grounds the thermodynamic analogy formally; Landauer's
@@ -311,7 +311,7 @@ mechanistic-interpretability or parsing dependency.
 | hypergrammar `relations.py` | `relation_similar` is the prototype for the ax-box demon test (§5.2) |
 | `hypergrammar TIME.md` OF-6 | Congruence relation dead code — blocking a full three-relation demon census |
 | W-coherence condition | The formal criterion for FORM: W∘f = f∘W must hold for any genuine closure |
-| The Oscillating Mind Against Breakable Walls | Finite □-operations cannot couple to ω-depth internal — demons can only operate at |
+| [The Oscillating Mind Against Breakable Walls](oscillating_mind_breakable_walls.md) | Finite □-operations cannot couple to ω-depth internal — demons can only operate at |
 |                               | surface depth, not at the full ω-depth internal; this bounds their Δ_τ from above |
 
 The critical structural gap is **OF-6 in hypergrammar TIME.md** (congruence relation
