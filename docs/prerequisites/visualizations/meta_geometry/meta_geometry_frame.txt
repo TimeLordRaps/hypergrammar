@@ -1,0 +1,29 @@
+Meta-Geometry Open Frame [meta_geometry]
+Purpose: Visualize the open derivation chain: Russell's three metageometry periods mapped to hypergrammar, with the □^13 closure unknown.
+
+Nodes:
+- □12: consolidative_recurrence Consolidative Recurrence (Closed) (chapter)
+- P1: Period 1: Consistency (Lobatchewsky/Bolyai) (chapter)
+- P2: Period 2: Manifold (Riemann/Helmholtz) (chapter)
+- P3: Period 3: Projective (Cayley/Klein) (chapter)
+- Filt: Filtration = ⊂ ≡ ⊂ ~ (criterion)
+- Abs: The Absolute (Klein's conic) (constraint)
+- MPhil: Meta-Philosophy (known unknown) (chapter)
+- Open: □^13(⬜) = ? (Open Frame) (chapter)
+
+Relations:
+- consolidative_recurrence Consolidative Recurrence (Closed) --[ground state enters metageometry via]--> Period 1: Consistency (Lobatchewsky/Bolyai)
+- Period 1: Consistency (Lobatchewsky/Bolyai) --[consistency demonstrated, generalization begins]--> Period 2: Manifold (Riemann/Helmholtz)
+- Period 2: Manifold (Riemann/Helmholtz) --[measurement discarded, projective structure revealed]--> Period 3: Projective (Cayley/Klein)
+- Period 3: Projective (Cayley/Klein) --[Absolute instantiation corresponds to relation depth]--> Filtration = ⊂ ≡ ⊂ ~
+- Filtration = ⊂ ≡ ⊂ ~ --[curvature parameter determines]--> The Absolute (Klein's conic)
+- The Absolute (Klein's conic) --[fixed reference provokes meta-philosophical question]--> Meta-Philosophy (known unknown)
+- Meta-Philosophy (known unknown) --[relationship probably doesn't exist, remains]--> □^13(⬜) = ? (Open Frame)
+- Period 3: Projective (Cayley/Klein) --[period 3 does not close the loop back to ⬜]--> □^13(⬜) = ? (Open Frame)
+
+Notes:
+- OPEN FRAME: □^13(⬜) is not resolved. This visualization is a theorem about the open state.
+- Period 1 (consistency) ↔ chomsky_hierarchy/hyper_inversion (Chomsky denial and loop embedding).
+- Period 2 (manifold) ↔ degrees_of_freedom, recursive_now_frame and recursive_now_frame_expanded (DoF, now-frame, curvature of derivation space).
+- Period 3 (projective) ↔ transframe_ontology, corrective_time_syntropy and mensaclaused_metaretrocausality (transframe, corrective Absolute, metaretrocausality).
+- Meta-philosophy and metageometry: similar move, unknown relationship.

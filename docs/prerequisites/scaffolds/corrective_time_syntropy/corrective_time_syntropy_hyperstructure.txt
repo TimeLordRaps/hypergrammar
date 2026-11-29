@@ -1,0 +1,28 @@
+Corrective Time Syntropy Scaffold [corrective_time_syntropy]
+Previous: transframe_ontology
+Previous signature: 401d3aa271ce7303361b632d8a65184f3164d08e33c79fda92cde66b3c537a8d
+Deterministic seed: 64b48dafdc1924dfd4eb4165bac582544994cac08337c5ea57ba9b05728c8152
+Signature: 25d9899fab6f42cb1e44286274d04dbdb8c8a85c3bf992f5ac42c3725157fadc
+
+Constraints:
+- corrective ordering over prediction
+- residual non-increase under bounded oscillation
+- trace-only historical constraints
+- ideal-attractor planning under uncertainty
+
+Nodes:
+- H0: corrective_time_syntropy hyperstructure (chapter)
+- H1: deterministic seed 64b48dafdc19 (seed)
+- H2: inherits 401d3aa271ce (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Deterministically extends transframe ontology scaffold.
+- Provides corrective ordering foundation for mensaclaused_metaretrocausality clause logic.

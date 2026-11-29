@@ -1,0 +1,29 @@
+{
+  "description": "exp_ord(\u03b9\u00b7\u03c0) + 1 = 0 at = level via Abel-Plana on absolutely convergent series",
+  "cos_ord_pi": {
+    "classical_value": -1,
+    "partial_sum_20_terms": -1.0000000000000002,
+    "error_from_exact": 2.220446049250313e-16,
+    "abel_plana_iota_correction": 0,
+    "reasoning": "Absolutely convergent power series \u2192 \u03b9-axis correction = 0 \u2192 Abel-Plana reduces to classical sum",
+    "status": "FORM"
+  },
+  "sin_ord_pi": {
+    "classical_value": 0,
+    "partial_sum_20_terms": 3.3280566969798723e-16,
+    "error_from_exact": 3.3280566969798723e-16,
+    "abel_plana_iota_correction": 0,
+    "status": "FORM"
+  },
+  "exp_ord_iota_pi": {
+    "real_part": -1,
+    "imag_part": 0,
+    "value": "-1 + \u03b9\u00b70"
+  },
+  "euler_identity_check": {
+    "exp_ord_iota_pi_plus_1": 0,
+    "equals_zero": true,
+    "status": "FORM"
+  },
+  "upgraded_from": "\u2261 level (transcendental_ordinates_and_omega_transform) \u2192 = level (ordinatic_integration)"
+}

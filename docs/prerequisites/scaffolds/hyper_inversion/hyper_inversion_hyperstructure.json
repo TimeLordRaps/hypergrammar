@@ -1,0 +1,67 @@
+{
+  "chapter_id": "hyper_inversion",
+  "chapter_title": "Hyper Inversion Scaffold",
+  "previous_chapter_id": "chomsky_hierarchy",
+  "previous_signature": "45000b00dca3b804d6cc9d2a54e37adb9ef594475a73c7d8e07ae27854d4af5f",
+  "deterministic_seed": "bf75a9a836fae1208dc3793b9b849f2f51080a2e1c76ecebd67d54cf8c246374",
+  "constraints": [
+    "ladder-to-loop reinterpretability",
+    "continuation closure diagnostics",
+    "relation filtration consistency (=, ≡, ~)",
+    "source-trail hyperlink accountability"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "hyper_inversion hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed bf75a9a836fa",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits 45000b00dca3",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Maps classical containment to loop cross-sections.",
+    "Creates deterministic anchor for DoF diagnostics in degrees_of_freedom."
+  ],
+  "signature": "abde81584d0e799cd264da2943872a8a2c00da300d3bb8c70c0167ca12377f10"
+}

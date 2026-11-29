@@ -1,0 +1,56 @@
+{
+  "chapter": "ordinatic_integration",
+  "title": "Remaining open frames after ordinatic_integration",
+  "frames": [
+    {
+      "id": "OF-53-1",
+      "name": "Ordinatic Paley-Wiener",
+      "status": "FRAME",
+      "description": "\u03a9-involution is FORM for polynomial-growth f. For exponential-type f, the Abel-Plana \u03b9-axis correction term needs bounding.",
+      "closure_criterion": "Ordinatic Paley-Wiener theorem: bound \u03b9-axis integral for exponential-type ordimate-indexed functions.",
+      "target_chapter": "planned (intelligence_and_intellect candidate)"
+    },
+    {
+      "id": "OF-53-2",
+      "name": "Bernoulli generating function from \u25a1-first-principles",
+      "status": "FRAME",
+      "description": "B(z) = z/(e_ord(z)-1) used as the generating function for W-values. Identified classically but not derived from \u25a1-axioms.",
+      "closure_criterion": "Derive B(z) via the ordinatic recurrence for Bernoulli numbers from the \u25a1-axioms directly.",
+      "target_chapter": "planned (timeless_tense candidate)"
+    },
+    {
+      "id": "OF-53-3",
+      "name": "Extended ordinatic residue theorem (higher-order poles)",
+      "status": "FRAME",
+      "description": "Residue theorem stated for order-1 poles only. Higher-order poles need Laurent series in ordinatic language.",
+      "closure_criterion": "Ordinatic Laurent series + residue formula for poles of order \u2265 2.",
+      "target_chapter": "planned (timeless_tense or intelligence_and_intellect)"
+    },
+    {
+      "id": "OF-17",
+      "name": "RH via W and \u03b9 (Riemann Hypothesis approach path)",
+      "status": "FRONTIER",
+      "description": "RH requires extending W-uniqueness to the ordinatic complex plane (not just real + \u03b9 axis). The complex W-spectrum is undefined.",
+      "closure_criterion": "Define W on the ordinatic complex plane. Show all zeros of ordinatic \u03b6 lie on the \u03b9-axis (Re(s)=1/2 analog).",
+      "target_chapter": "deep frontier; no near-term chapter planned"
+    },
+    {
+      "id": "OF-W-essential",
+      "name": "W on essential-singularity ordinates",
+      "status": "FRONTIER",
+      "description": "Abel-Plana does not apply when the generating function has essential singularities. These ordinates are outside current W-uniqueness FORM.",
+      "closure_criterion": "Extend ordinatic W via a non-Abel-Plana path (e.g., ordinatic Weierstrass product representation).",
+      "target_chapter": "deep frontier"
+    }
+  ],
+  "closed_this_chapter": [
+    "W-uniqueness (OF-16) \u2014 FORM for hyper-analytic generating functions with isolated poles",
+    "W(T(\u03c9)) = -1/12 \u2014 FORM",
+    "W(\u03c9) = -1/2 \u2014 FORM",
+    "W(\u03a3 n^2) = 0 \u2014 FORM",
+    "Euler identity exp_ord(\u03b9\u00b7\u03c0)+1=0 \u2014 FORM",
+    "Euler's Formula exp_ord(\u03b9\u00b7\u03b8) = cos(\u03b8)+\u03b9\u00b7sin(\u03b8) for all real \u03b8 \u2014 FORM",
+    "\u03a9-involution for polynomial-growth f \u2014 FORM",
+    "Full W-spectrum for power sums (k=0..5) \u2014 FORM"
+  ]
+}

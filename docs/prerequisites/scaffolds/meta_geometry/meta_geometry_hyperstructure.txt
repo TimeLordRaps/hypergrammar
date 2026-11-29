@@ -1,0 +1,31 @@
+Meta-Geometry [meta_geometry]
+Previous: geometry
+Previous signature: 72eda3836a9194ed0f432c1cbe0f65db92e60632401b221bd8b8809851cdbcbd
+Deterministic seed: 29570e597f25e45a6142c9a550f739904416a0518aa3ee1e4fd746cbaf8a512d
+Signature: 00035fded6f3eb88240cd585b6c35142cb67f5bf60f8d8b38057ae4f69032db5
+
+Constraints:
+- Russell metageometry three periods: consistency, manifold, projective
+- Russell metageometry three periods: consistency, manifold, projective
+- filtration = ⊂ ≡ ⊂ ~ as curvature depth
+- meta-philosophy relationship to metageometry: known unknown
+- comprehension (geometry) vs understanding (philosophy): bridge via consolidative_recurrence
+
+Nodes:
+- H0: meta_geometry hyperstructure (chapter)
+- H1: deterministic seed 29570e597f25 (seed)
+- H2: inherits 72eda3836a91 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Now preceded by geometry as its base formalism.
+- Written at the end of the founding session (one intensive day, new beginnings). The recording is the form.
+- Three periods of metageometry mirror three relation depths in hypergrammar.
+- The compression: Euclidean = zero-curvature special case; Chomsky = zero-loop special case.

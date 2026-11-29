@@ -1,0 +1,28 @@
+Degrees of Freedom Scaffold [degrees_of_freedom]
+Previous: hyper_inversion
+Previous signature: abde81584d0e799cd264da2943872a8a2c00da300d3bb8c70c0167ca12377f10
+Deterministic seed: a46e9f404c5406a08686dfcd1b1e7c1ef464c061715877ffe7a9f762ed910b13
+Signature: 901a6a5b1ad7815046b5b0232a3f244c8b7b4e7ef0a487fa2e4ef8c3d4f5787a
+
+Constraints:
+- state-variable and constraint separability
+- DoF sign classification (positive/zero/negative)
+- overconstraint contradiction signaling
+- cross-domain constraint transferability
+
+Nodes:
+- H0: degrees_of_freedom hyperstructure (chapter)
+- H1: deterministic seed a46e9f404c54 (seed)
+- H2: inherits abde81584d0e (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Produces deterministic diagnostic manifold for recursive-now chapters.
+- Acts as pre-constraint anchor before recursive_now_frame and recursive_now_frame_expanded.

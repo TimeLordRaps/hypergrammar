@@ -1,0 +1,32 @@
+Topology [topology]
+Previous: geometric_philosophic_connectome
+Previous signature: 810f3af3586488a57e05495403faffdacf3c4fb49dcafcc4da970afeaa435261
+Deterministic seed: f75439d1b394ce398eae2f46006ca74062a5082fa81cf39763047606f311d238
+Signature: ec36112bc323471748d44e374cf2b59c9a129d8fa014e250120dafbe0bde8c1a
+
+Constraints:
+- topology = properties preserved under continuous deformation (no tearing, no gluing)
+- three axioms: empty/whole open, arbitrary unions open, finite intersections open
+- homeomorphism = topological equivalence; invariants = genus, π₁, χ, dimension
+- hierarchy: Set ⊃ Topology ⊃ Differential ⊃ Metric ⊃ Geometry
+- similarity ~ is the topological relation: neighborhoods, not distances
+
+Nodes:
+- H0: topology hyperstructure (chapter)
+- H1: deterministic seed f75439d1b394 (seed)
+- H2: inherits 810f3af35864 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Base formalism for meta-topologies (meta_topologies). Must precede, not follow.
+- Topology was implicitly present from fixed_point_and_loop_operator: the loop □→□(□)→□(□(□))~□ is topological.
+- The filtration = ⊂ ≡ ⊂ ~ recapitulates Set⊃Topology⊃...⊃Geometry in reverse.
+- Classification of surfaces: genus determines closed orientable surface type.
+- Classification of derivations: closed (loop), open (curve), oscillating (paradox).

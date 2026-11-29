@@ -1,0 +1,32 @@
+Geometry [geometry]
+Previous: consolidative_recurrence
+Previous signature: afb22f16b1403da3ba9f7f5cba77c32c48249bf0a55aa54e74f97ddb903df5e8
+Deterministic seed: bec7b641d63263836411796a0d3cd671bf879843cd8d292abde9ec7a1ffc12be
+Signature: 72eda3836a9194ed0f432c1cbe0f65db92e60632401b221bd8b8809851cdbcbd
+
+Constraints:
+- Euclid five postulates: the parallel postulate is the hidden parameter
+- Klein Erlangen Programme: geometry = transformation group
+- Riemannian generalization: curvature as variable, not constant
+- projective geometry: metric discarded, incidence and cross-ratio preserved
+- filtration = ⊂ ≡ ⊂ ~ maps to geometric → projective resolution
+
+Nodes:
+- H0: geometry hyperstructure (chapter)
+- H1: deterministic seed bec7b641d632 (seed)
+- H2: inherits afb22f16b140 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Base formalism for meta-geometry (meta_geometry). Must precede, not follow.
+- Geometry was implicitly present since grammar_fundamentals (parse trees have spatial structure).
+- Named explicitly here so meta-geometry can generalize it.
+- The parallel postulate is parameter-shaped, not axiom-shaped — the crack through which meta-geometry enters.
+- Erlangen link: □ is the transformation group, = ≡ ~ are three invariant levels.

@@ -1,0 +1,71 @@
+{
+  "chapter_id": "geometric_philosophic_connectome",
+  "chapter_title": "The Geometric-Philosophic Connectome",
+  "previous_chapter_id": "meta_philosophy",
+  "previous_signature": "57ee71de1a438a13aaa3a41ae9d4498a972ea9fe5cf7b3c6bc38d7c02ece5935",
+  "deterministic_seed": "93f9a4060775c4db35ada0a1e0aa34af6d6858dffe537d69cbe89e920788a4a1",
+  "constraints": [
+    "four corners: geometry, philosophy, meta-geometry, meta-philosophy",
+    "four edges: directed reasoning relationships between adjacent corners",
+    "two diagonals: Kant (geo↔meta-phil), Gödel (phil↔meta-geo)",
+    "center = □: fixed point where all four corners are indistinguishable",
+    "recursive isomorphism: 180° rotation generates the structure, ax-loop"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "geometric_philosophic_connectome hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed 93f9a4060775",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits 57ee71de1a43",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "First irreducibly 2-dimensional structure in the prerequisites.",
+    "VSM mapping: corners=System 1, edges=System 2, diagonals=System 3, meta-edge=System 4, center=System 5.",
+    "Physical frame: recursive isomorphism (two systems, structural mapping).",
+    "Abstract frame: self-isomorphism (one system, rotation).",
+    "The two frames are ~-related but not =-related or ≡-related."
+  ],
+  "signature": "810f3af3586488a57e05495403faffdacf3c4fb49dcafcc4da970afeaa435261"
+}

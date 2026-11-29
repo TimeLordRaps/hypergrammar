@@ -1,0 +1,29 @@
+Fractal Hypergrammar & Language Compression [fractal_hypergrammar_compression]
+Previous: necessity_constraint_form
+Previous signature: 6e7f7059b05066b283f0a9295c4ad07e9333146ab73a2970928a5eb2a243ebcc
+Deterministic seed: 8c8810693928f0969386fa21bdc9a561957b26d061957293579d5f4e96ac9f55
+Signature: 186b6e94c6af765410ce737cdb739dacae370a0ba8ef72c666245a7da512fd34
+
+Constraints:
+- language compression formula
+- meta-dimensions integration
+- mbit and cbit representation constraints
+- language calculus closure over time
+
+Nodes:
+- H0: fractal_hypergrammar_compression hyperstructure (chapter)
+- H1: deterministic seed 8c8810693928 (seed)
+- H2: inherits 6e7f7059b050 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Acts as the second larger loop wrapping the 01-10 sequence.
+- Defines the superexponential internal states collapsed to exponential observables.
+- MBits observe speciation trajectories as internal latent dynamics.

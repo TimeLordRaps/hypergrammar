@@ -1,0 +1,28 @@
+Hyper Inversion Scaffold [hyper_inversion]
+Previous: chomsky_hierarchy
+Previous signature: 45000b00dca3b804d6cc9d2a54e37adb9ef594475a73c7d8e07ae27854d4af5f
+Deterministic seed: bf75a9a836fae1208dc3793b9b849f2f51080a2e1c76ecebd67d54cf8c246374
+Signature: abde81584d0e799cd264da2943872a8a2c00da300d3bb8c70c0167ca12377f10
+
+Constraints:
+- ladder-to-loop reinterpretability
+- continuation closure diagnostics
+- relation filtration consistency (=, ≡, ~)
+- source-trail hyperlink accountability
+
+Nodes:
+- H0: hyper_inversion hyperstructure (chapter)
+- H1: deterministic seed bf75a9a836fa (seed)
+- H2: inherits 45000b00dca3 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Maps classical containment to loop cross-sections.
+- Creates deterministic anchor for DoF diagnostics in degrees_of_freedom.

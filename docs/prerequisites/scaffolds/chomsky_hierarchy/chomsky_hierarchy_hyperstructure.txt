@@ -1,0 +1,28 @@
+Chomsky Hierarchy Scaffold [chomsky_hierarchy]
+Previous: grammar_fundamentals
+Previous signature: 1f0058276ad37dc4916c40e028be2bf329a2d0498b51069f8f13082b9ce3f98e
+Deterministic seed: d73aad88c3fc965b2a71dcf2e7d146db824ce606296bb73aeed7c0d3a900d8f5
+Signature: 45000b00dca3b804d6cc9d2a54e37adb9ef594475a73c7d8e07ae27854d4af5f
+
+Constraints:
+- strict class containment ordering
+- machine-intuition correspondence
+- expressivity-burden tradeoff tracking
+- type transition traceability
+
+Nodes:
+- H0: chomsky_hierarchy hyperstructure (chapter)
+- H1: deterministic seed d73aad88c3fc (seed)
+- H2: inherits 1f0058276ad3 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Deterministically extends grammar_fundamentals scaffold signature.
+- Provides class-order anchor for inversion framing in hyper_inversion.

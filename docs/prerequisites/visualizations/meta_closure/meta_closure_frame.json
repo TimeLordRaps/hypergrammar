@@ -1,0 +1,142 @@
+{
+  "doc_id": "meta_closure",
+  "doc_title": "Meta-Closure: The Operator-Term Closure",
+  "purpose": "Visualize meta-closure: □ as term+operator, reversed filtration (~ primary, = derived), the □ degenerate dichrome, closure arc, and evanescence argument.",
+  "nodes": [
+    {
+      "key": "SQ_TERM",
+      "label": "□ as Term (ground state, fixed point)",
+      "kind": "concept"
+    },
+    {
+      "key": "SQ_OP",
+      "label": "□ as Operator (closure operation)",
+      "kind": "concept"
+    },
+    {
+      "key": "COLLAPSE",
+      "label": "Operator-Term Closure: □(x) as self-formalism",
+      "kind": "concept"
+    },
+    {
+      "key": "SIM",
+      "label": "~ Similarity (primary, survives evanescence)",
+      "kind": "criterion"
+    },
+    {
+      "key": "CONG",
+      "label": "≡ Congruence (outcome-based, depth-free)",
+      "kind": "criterion"
+    },
+    {
+      "key": "EQ",
+      "label": "= Equality (derived, earned by closure)",
+      "kind": "criterion"
+    },
+    {
+      "key": "EVAN",
+      "label": "Evanescence Argument (= presupposed → flat → nothing)",
+      "kind": "concept"
+    },
+    {
+      "key": "FILT",
+      "label": "Reversed Filtration: ~ ⊃ ≡ ⊃ =",
+      "kind": "concept"
+    },
+    {
+      "key": "LQ_DICHR",
+      "label": "□ Degenerate Dichrome (inseparable, 0-dim)",
+      "kind": "concept"
+    },
+    {
+      "key": "GP_DICHR",
+      "label": "Geo/Phil Dichrome (separable, S², 7-dim)",
+      "kind": "chapter"
+    },
+    {
+      "key": "HIER",
+      "label": "Closure Arc: □ → Geo/Phil → Domain",
+      "kind": "concept"
+    },
+    {
+      "key": "META_CL",
+      "label": "Meta-Closure: □(□) ~ □",
+      "kind": "concept"
+    }
+  ],
+  "edges": [
+    {
+      "source": "SQ_TERM",
+      "target": "COLLAPSE",
+      "relation": "same entity, two modes"
+    },
+    {
+      "source": "SQ_OP",
+      "target": "COLLAPSE",
+      "relation": "same entity, two modes"
+    },
+    {
+      "source": "COLLAPSE",
+      "target": "META_CL",
+      "relation": "self-application yields meta-closure"
+    },
+    {
+      "source": "EVAN",
+      "target": "SIM",
+      "relation": "evanescence selects ~ as only survivor"
+    },
+    {
+      "source": "SIM",
+      "target": "CONG",
+      "relation": "~ plus structural coincidence"
+    },
+    {
+      "source": "CONG",
+      "target": "EQ",
+      "relation": "≡ plus path coincidence (finest, derived)"
+    },
+    {
+      "source": "SIM",
+      "target": "FILT",
+      "relation": "dependence runs downward from ~"
+    },
+    {
+      "source": "FILT",
+      "target": "EQ",
+      "relation": "= is the reward for closure"
+    },
+    {
+      "source": "COLLAPSE",
+      "target": "LQ_DICHR",
+      "relation": "two modes of one entity = degenerate dichrome"
+    },
+    {
+      "source": "LQ_DICHR",
+      "target": "GP_DICHR",
+      "relation": "generates the possibility of separable dichromes"
+    },
+    {
+      "source": "GP_DICHR",
+      "target": "HIER",
+      "relation": "topological phase in closure arc"
+    },
+    {
+      "source": "LQ_DICHR",
+      "target": "HIER",
+      "relation": "pre-topological phase in closure arc"
+    },
+    {
+      "source": "META_CL",
+      "target": "COLLAPSE",
+      "relation": "the mechanism that makes closure possible"
+    }
+  ],
+  "notes": [
+    "Meta-closure: the closure of the closure operation itself.",
+    "□ is self-formal in operator mode — not a separate operator concept.",
+    "Self-verification (□ = □) is zero-order. Meta-closure (□(□) ~ □) is generative.",
+    "□ degenerate dichrome is inseparable (no pure corners), unlike geo/phil (separable, has surface).",
+    "Pre-topological: operator required before open sets, before topology.",
+    "Sometimes you wonder. Why would you ever wonder?"
+  ]
+}

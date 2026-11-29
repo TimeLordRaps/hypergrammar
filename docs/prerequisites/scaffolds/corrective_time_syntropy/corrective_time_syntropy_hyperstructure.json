@@ -1,0 +1,67 @@
+{
+  "chapter_id": "corrective_time_syntropy",
+  "chapter_title": "Corrective Time Syntropy Scaffold",
+  "previous_chapter_id": "transframe_ontology",
+  "previous_signature": "401d3aa271ce7303361b632d8a65184f3164d08e33c79fda92cde66b3c537a8d",
+  "deterministic_seed": "64b48dafdc1924dfd4eb4165bac582544994cac08337c5ea57ba9b05728c8152",
+  "constraints": [
+    "corrective ordering over prediction",
+    "residual non-increase under bounded oscillation",
+    "trace-only historical constraints",
+    "ideal-attractor planning under uncertainty"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "corrective_time_syntropy hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed 64b48dafdc19",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits 401d3aa271ce",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Deterministically extends transframe ontology scaffold.",
+    "Provides corrective ordering foundation for mensaclaused_metaretrocausality clause logic."
+  ],
+  "signature": "25d9899fab6f42cb1e44286274d04dbdb8c8a85c3bf992f5ac42c3725157fadc"
+}

@@ -1,0 +1,32 @@
+Meta-Topologies: The Hyperdichotome [meta_topologies]
+Previous: topology
+Previous signature: ec36112bc323471748d44e374cf2b59c9a129d8fa014e250120dafbe0bde8c1a
+Deterministic seed: 3d61dc58aa3bf0f4b4681a3d12f5c3621310f0bc64a51b775a536946a91886df
+Signature: d02cb59635cc1f4c524d3a4c59a1d46237a54946f63c2f8f08c355654a164de5
+
+Constraints:
+- dichrome = two-coloured meta-topological form (geometry + philosophy colorings)
+- full dichrome = S² (sphere, χ=2, genus 0, simply connected)
+- reduced dichrome = ℝP² (projective plane, Z₂ quotient, non-orientable)
+- 7 dimensions: 19 variables − 12 constraints; spans Z→Q→algebraic→transcendental
+- dimensional constants: √2 (aspect ratio), φ (base/meta ratio), π (Gauss-Bonnet curvature)
+
+Nodes:
+- H0: meta_topologies hyperstructure (chapter)
+- H1: deterministic seed 3d61dc58aa3b (seed)
+- H2: inherits ec36112bc323 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Hyperdichotome / dichrome: from Greek di- (two) + khrôma (colour). Cf. chromosome.
+- Meta-topology = topology of the space of all topologies on the connectome.
+- Physical frame = sphere; abstract frame (quotiented by self-isomorphism) = projective plane.
+- Irrational dimensions: geometry/philosophy ratio = √2, not rational.
+- Cascade closes: meta-meta-topology ~ meta-topology by ax-loop.

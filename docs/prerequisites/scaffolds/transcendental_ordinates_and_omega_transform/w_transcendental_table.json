@@ -1,0 +1,42 @@
+{
+  "table": {
+    "pi": {
+      "ordinatic_form": "half-period of iota rotation (2 iota-steps)",
+      "classical_value": 3.141592653589793,
+      "ordinatic_class": "rotation ordimate",
+      "algebraic": false,
+      "closure_status": "~ closed, FRAME toward =",
+      "note": "Frequency picture: pi is WHERE the rotation returns after 2 steps, not a specific decimal."
+    },
+    "e": {
+      "ordinatic_form": "W(exp_ord(1)) = fixed point of Language Derivative",
+      "classical_value": 2.718281828459045,
+      "ordinatic_class": "growth ordimate (Language Derivative fixed point)",
+      "algebraic": false,
+      "closure_status": "~ closed, FRAME toward ="
+    },
+    "ln(2)": {
+      "ordinatic_form": "W(alternating harmonic ordimate: 1 - 1/2 + 1/3 - ...)",
+      "classical_value": 0.6931471805599453,
+      "ordinatic_class": "alternating harmonic ordimate",
+      "algebraic": false,
+      "closure_status": "~ closed (Dirichlet eta at s=1)"
+    },
+    "phi (golden ratio)": {
+      "ordinatic_form": "W(depth-omega self-nesting continued fraction)",
+      "classical_value": 1.618033988749895,
+      "ordinatic_class": "depth-omega =-fixed-point (algebraic irrational)",
+      "algebraic": true,
+      "closure_status": "~ closed",
+      "note": "Algebraic: phi^2 = phi + 1. Simpler than transcendentals: reaches =-fixed-point at depth omega."
+    },
+    "sqrt(2)": {
+      "ordinatic_form": "W(degree-2 polynomial root at finite depth)",
+      "classical_value": 1.4142135623730951,
+      "ordinatic_class": "finite-depth =-solution (algebraic irrational)",
+      "algebraic": true,
+      "closure_status": "FORM at =-cross-section"
+    }
+  },
+  "transcendental_characterization": "Transcendental = W-class not reducible to any =-polynomial root. Transcendentals live in ~ classes whose ordinatic form requires rotation or growth structure that no polynomial over the rationals can generate."
+}

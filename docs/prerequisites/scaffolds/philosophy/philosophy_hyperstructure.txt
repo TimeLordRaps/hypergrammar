@@ -1,0 +1,32 @@
+Philosophy [philosophy]
+Previous: meta_geometry
+Previous signature: 00035fded6f3eb88240cd585b6c35142cb67f5bf60f8d8b38057ae4f69032db5
+Deterministic seed: d29b8212d096739cb10ca89e4333029172e56e2092de27035143341bcb3531f9
+Signature: 1ffd350173a74c156a71c6cefd2586dffe117c8c25804d094786f47939d267b0
+
+Constraints:
+- philosophy = formal study of presuppositions
+- three traditions: analytic (flat), continental (curved), eastern (projective/metric-free)
+- argument = derivation chain; axioms = ground state; inference rules = □
+- deduction/induction/abduction map to □-application/continuation/inverse-□
+- paradoxes = open frames: oscillating derivation chains that do not close
+
+Nodes:
+- H0: philosophy hyperstructure (chapter)
+- H1: deterministic seed d29b8212d096 (seed)
+- H2: inherits 00035fded6f3 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Base formalism for meta-philosophy (meta_philosophy). Must precede, not follow.
+- Philosophy was implicitly present since grammar_fundamentals (choosing axioms is philosophical).
+- The three traditions parallel the three geometries: Euclidean/Riemannian/projective.
+- Table: analytic=curvature 0, continental=curvature varies, eastern=no metric.
+- The hidden parameter of philosophy: the reasoning-object relationship.

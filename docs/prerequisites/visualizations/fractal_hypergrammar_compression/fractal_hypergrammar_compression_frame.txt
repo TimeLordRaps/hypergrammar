@@ -1,0 +1,23 @@
+Fractal Hypergrammar & Language Compression [fractal_hypergrammar_compression]
+Purpose: Visualize the second larger fractal loop wrapping the 01-10 cycle, introducing language compression, cbits, and mbits.
+
+Nodes:
+- L1: Loop 1 (grammar_fundamentals through necessity_constraint_form) (chapter)
+- MBit: Model-Bit (MBit) (chapter)
+- CBit: Context-Bit (CBit) (chapter)
+- LC: Language Calculus (criterion)
+- Comp: Language Compression Formula (constraint)
+- L2: Loop 2 (Fractal Hypergrammar) (chapter)
+
+Relations:
+- Loop 1 (grammar_fundamentals through necessity_constraint_form) --[collapses structurally into]--> Model-Bit (MBit)
+- Context-Bit (CBit) --[provides superexponential storage for]--> Language Compression Formula
+- Model-Bit (MBit) --[composed of]--> Context-Bit (CBit)
+- Language Calculus --[derives density ratio]--> Language Compression Formula
+- Language Compression Formula --[defines the atomic basis of]--> Loop 2 (Fractal Hypergrammar)
+- Loop 2 (Fractal Hypergrammar) --[wraps and observes]--> Loop 1 (grammar_fundamentals through necessity_constraint_form)
+
+Notes:
+- fractal_hypergrammar_compression observes the closed loop from the outside.
+- The entire form derivation behaves as the universal base U for the next level.
+- The Language Compression Formula computes the density of Meaning packed into a collapsed Language expression.

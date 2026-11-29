@@ -1,0 +1,34 @@
+Necessity Constraint Form [necessity_constraint_form]
+Purpose: Visualize dual status of necessity_constraint_form: computably extracted from 01–09 yet presupposing 01 as closure return.
+
+Nodes:
+- C1: grammar_fundamentals (chapter)
+- C2: chomsky_hierarchy (chapter)
+- C3: hyper_inversion (chapter)
+- C4: degrees_of_freedom (chapter)
+- C5: recursive_now_frame (chapter)
+- C6: recursive_now_frame_expanded (chapter)
+- C7: transframe_ontology (chapter)
+- C8: corrective_time_syntropy (chapter)
+- C9: mensaclaused_metaretrocausality (chapter)
+- C10: necessity_constraint_form Necessity Constraint (constraint)
+- CLS: System Closure (criterion)
+
+Relations:
+- grammar_fundamentals --[defines basis for]--> chomsky_hierarchy
+- chomsky_hierarchy --[enables]--> hyper_inversion
+- hyper_inversion --[enables]--> degrees_of_freedom
+- degrees_of_freedom --[constrains]--> recursive_now_frame
+- recursive_now_frame --[expands]--> recursive_now_frame_expanded
+- recursive_now_frame_expanded --[grounds]--> transframe_ontology
+- transframe_ontology --[feeds]--> corrective_time_syntropy
+- corrective_time_syntropy --[feeds]--> mensaclaused_metaretrocausality
+- mensaclaused_metaretrocausality --[computably defines]--> necessity_constraint_form Necessity Constraint
+- necessity_constraint_form Necessity Constraint --[presupposes]--> grammar_fundamentals
+- necessity_constraint_form Necessity Constraint --[is defined as]--> System Closure
+- System Closure --[re-enters system at]--> grammar_fundamentals
+
+Notes:
+- necessity_constraint_form is discovered after 01–09 are computably defined.
+- necessity_constraint_form simultaneously acts as presupposed condition of grammar_fundamentals.
+- Closure is the system-level necessity constraint.

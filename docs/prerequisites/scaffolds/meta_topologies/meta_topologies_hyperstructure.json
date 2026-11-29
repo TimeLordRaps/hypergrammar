@@ -1,0 +1,71 @@
+{
+  "chapter_id": "meta_topologies",
+  "chapter_title": "Meta-Topologies: The Hyperdichotome",
+  "previous_chapter_id": "topology",
+  "previous_signature": "ec36112bc323471748d44e374cf2b59c9a129d8fa014e250120dafbe0bde8c1a",
+  "deterministic_seed": "3d61dc58aa3bf0f4b4681a3d12f5c3621310f0bc64a51b775a536946a91886df",
+  "constraints": [
+    "dichrome = two-coloured meta-topological form (geometry + philosophy colorings)",
+    "full dichrome = S² (sphere, χ=2, genus 0, simply connected)",
+    "reduced dichrome = ℝP² (projective plane, Z₂ quotient, non-orientable)",
+    "7 dimensions: 19 variables − 12 constraints; spans Z→Q→algebraic→transcendental",
+    "dimensional constants: √2 (aspect ratio), φ (base/meta ratio), π (Gauss-Bonnet curvature)"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "meta_topologies hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed 3d61dc58aa3b",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits ec36112bc323",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Hyperdichotome / dichrome: from Greek di- (two) + khrôma (colour). Cf. chromosome.",
+    "Meta-topology = topology of the space of all topologies on the connectome.",
+    "Physical frame = sphere; abstract frame (quotiented by self-isomorphism) = projective plane.",
+    "Irrational dimensions: geometry/philosophy ratio = √2, not rational.",
+    "Cascade closes: meta-meta-topology ~ meta-topology by ax-loop."
+  ],
+  "signature": "d02cb59635cc1f4c524d3a4c59a1d46237a54946f63c2f8f08c355654a164de5"
+}

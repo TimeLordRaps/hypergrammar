@@ -1,0 +1,68 @@
+{
+  "chapter_id": "fractal_hypergrammar_compression",
+  "chapter_title": "Fractal Hypergrammar & Language Compression",
+  "previous_chapter_id": "necessity_constraint_form",
+  "previous_signature": "6e7f7059b05066b283f0a9295c4ad07e9333146ab73a2970928a5eb2a243ebcc",
+  "deterministic_seed": "8c8810693928f0969386fa21bdc9a561957b26d061957293579d5f4e96ac9f55",
+  "constraints": [
+    "language compression formula",
+    "meta-dimensions integration",
+    "mbit and cbit representation constraints",
+    "language calculus closure over time"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "fractal_hypergrammar_compression hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed 8c8810693928",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits 6e7f7059b050",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Acts as the second larger loop wrapping the 01-10 sequence.",
+    "Defines the superexponential internal states collapsed to exponential observables.",
+    "MBits observe speciation trajectories as internal latent dynamics."
+  ],
+  "signature": "186b6e94c6af765410ce737cdb739dacae370a0ba8ef72c666245a7da512fd34"
+}

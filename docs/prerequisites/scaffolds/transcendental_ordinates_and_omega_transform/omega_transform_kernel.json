@@ -1,0 +1,583 @@
+{
+  "description": "Classical DFT kernel table (N=8) as calibration. In the Omega-transform, N -> omega (limit ordimate) and the kernel becomes exp_ord(-iota * pi * n*k / omega).",
+  "kernel_table_N8": [
+    {
+      "N": 8,
+      "n": 0,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*1*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*3*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*5*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 0,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*7*0/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 1,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*1/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 1,
+      "Re": 0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*1*1/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 1,
+      "Re": 0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*1/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 1,
+      "Re": -0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*3*1/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 1,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*1/8) = iota^(-1 mod 4)",
+      "ordinatic_note": "At n=N/2, k=1: iota^(-2*(N/2)*1/N) = iota^(-1) = -iota (270 deg = -pi/2 rotation)"
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 1,
+      "Re": -0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*5*1/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 1,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*1/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 1,
+      "Re": 0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*7*1/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 2,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*2/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 2,
+      "Re": 0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*1*2/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 2,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*2/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 2,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*3*2/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 2,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*2/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 2,
+      "Re": 0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*5*2/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 2,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*2/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 2,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*7*2/8) = iota^(-4 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 3,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*3/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 3,
+      "Re": -0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*1*3/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 3,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*3/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 3,
+      "Re": 0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*3*3/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 3,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*3/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 3,
+      "Re": 0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*5*3/8) = iota^(-4 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 3,
+      "Re": 0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*3/8) = iota^(-5 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 3,
+      "Re": -0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*7*3/8) = iota^(-6 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 4,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*4/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 4,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*1*4/8) = iota^(-1 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 4,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*4/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 4,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*3*4/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 4,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*4/8) = iota^(-4 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 4,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*5*4/8) = iota^(-5 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 4,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*4/8) = iota^(-6 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 4,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*7*4/8) = iota^(-7 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 5,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*5/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 5,
+      "Re": -0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*1*5/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 5,
+      "Re": 0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*5/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 5,
+      "Re": 0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*3*5/8) = iota^(-4 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 5,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*5/8) = iota^(-5 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 5,
+      "Re": 0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*5*5/8) = iota^(-7 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 5,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*5/8) = iota^(-8 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 5,
+      "Re": -0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*7*5/8) = iota^(-9 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 6,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*6/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 6,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*1*6/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 6,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*6/8) = iota^(-3 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 6,
+      "Re": 0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*3*6/8) = iota^(-5 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 6,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*6/8) = iota^(-6 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 6,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*5*6/8) = iota^(-8 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 6,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*6/8) = iota^(-9 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 6,
+      "Re": -0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*7*6/8) = iota^(-11 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 0,
+      "k": 7,
+      "Re": 1.0,
+      "Im": 0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*0*7/8) = iota^(0 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 1,
+      "k": 7,
+      "Re": 0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*1*7/8) = iota^(-2 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "k": 7,
+      "Re": -0.0,
+      "Im": 1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*2*7/8) = iota^(-4 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "k": 7,
+      "Re": -0.707107,
+      "Im": 0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*3*7/8) = iota^(-6 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "k": 7,
+      "Re": -1.0,
+      "Im": -0.0,
+      "iota_rotation_quarter_turns": "iota^(-2*4*7/8) = iota^(-7 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 5,
+      "k": 7,
+      "Re": -0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*5*7/8) = iota^(-9 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "k": 7,
+      "Re": -0.0,
+      "Im": -1.0,
+      "iota_rotation_quarter_turns": "iota^(-2*6*7/8) = iota^(-11 mod 4)",
+      "ordinatic_note": ""
+    },
+    {
+      "N": 8,
+      "n": 7,
+      "k": 7,
+      "Re": 0.707107,
+      "Im": -0.707107,
+      "iota_rotation_quarter_turns": "iota^(-2*7*7/8) = iota^(-13 mod 4)",
+      "ordinatic_note": ""
+    }
+  ],
+  "fundamental_frequency": "pi (the half-rotation, 2 iota-steps)",
+  "limit": "As N -> omega: the DFT kernel becomes the Omega-transform kernel."
+}

@@ -1,0 +1,67 @@
+{
+  "chapter_id": "chomsky_hierarchy",
+  "chapter_title": "Chomsky Hierarchy Scaffold",
+  "previous_chapter_id": "grammar_fundamentals",
+  "previous_signature": "1f0058276ad37dc4916c40e028be2bf329a2d0498b51069f8f13082b9ce3f98e",
+  "deterministic_seed": "d73aad88c3fc965b2a71dcf2e7d146db824ce606296bb73aeed7c0d3a900d8f5",
+  "constraints": [
+    "strict class containment ordering",
+    "machine-intuition correspondence",
+    "expressivity-burden tradeoff tracking",
+    "type transition traceability"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "chomsky_hierarchy hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed d73aad88c3fc",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits 1f0058276ad3",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Deterministically extends grammar_fundamentals scaffold signature.",
+    "Provides class-order anchor for inversion framing in hyper_inversion."
+  ],
+  "signature": "45000b00dca3b804d6cc9d2a54e37adb9ef594475a73c7d8e07ae27854d4af5f"
+}

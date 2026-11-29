@@ -1,0 +1,7 @@
+{
+  "claim": "W is a function (single-valued) IFF the Omega-transform is well-defined (single-valued output)",
+  "direction_1": "If W is single-valued: each Omega[f](k) = W(omega-sum) is a specific value. Transform is well-defined.",
+  "direction_2": "If Omega is well-defined: its output at each k is a specific value. Since the output is W(omega-sum), W must be selecting a unique value. W is single-valued.",
+  "status": "~ closed equivalence (FORM at structural level). = proof requires Omega-involution.",
+  "consequence": "Every numerical confirmation of the zeta functional equation is an instance of Omega well-definition, which is evidence of W-uniqueness at that specific ordimate."
+}

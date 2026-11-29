@@ -1,0 +1,72 @@
+{
+  "chapter_id": "meta_closure",
+  "chapter_title": "Meta-Closure: The Operator-Term Collapse",
+  "previous_chapter_id": "meta_topologies",
+  "previous_signature": "d02cb59635cc1f4c524d3a4c59a1d46237a54946f63c2f8f08c355654a164de5",
+  "deterministic_seed": "381fd278811a75dda6d056dc5ad5386723588b4f98bb54825493a4bdcf382c32",
+  "constraints": [
+    "□ is both term and operator: □(x) = ground self-application",
+    "~ is primary (survives evanescence); = is derived (earned by closure)",
+    "≡ is depth-free: same outcome regardless of path, no past presupposed",
+    "filtration reverses dependence: ~ ⊃ ≡ ⊃ = (built down from ~)",
+    "□ self-application is degenerate: inseparable, pre-topological, zero-dimensional"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "meta_closure hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed 381fd278811a",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits d02cb59635cc",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Meta-closure = the closure that makes closure possible.",
+    "Evanescence argument: presupposing = makes everything immortal → flat → nothing.",
+    "Historical notation: no separate operator symbol exists — □ is operator mode.",
+    "Dichrome arc: operator/term □ (pre-topological) → geo/phil (topological, S²) → domain.",
+    "Self-verification is zero-order; meta-closure is generative.",
+    "The fixed-point equation revised: □(□) ~ □ ~ □(□(□))."
+  ],
+  "signature": "277c15a24c663364b3a8759fb74f87e993b52fc6b863453c04ecb046487702b3"
+}

@@ -1,0 +1,49 @@
+{
+  "rotation_cycle": [
+    {
+      "step": 0,
+      "iota_power": "iota^0",
+      "value": 1,
+      "classical_angle_deg": 0,
+      "form": "1"
+    },
+    {
+      "step": 1,
+      "iota_power": "iota^1",
+      "value": "iota",
+      "classical_angle_deg": 90,
+      "form": "iota"
+    },
+    {
+      "step": 2,
+      "iota_power": "iota^2",
+      "value": -1,
+      "classical_angle_deg": 180,
+      "form": "-1",
+      "note": "pi-rotation: maps 1 -> -1. This is the ordinatic definition of pi."
+    },
+    {
+      "step": 3,
+      "iota_power": "iota^3",
+      "value": "-iota",
+      "classical_angle_deg": 270,
+      "form": "-iota"
+    },
+    {
+      "step": 4,
+      "iota_power": "iota^4",
+      "value": 1,
+      "classical_angle_deg": 360,
+      "form": "1",
+      "note": "Full 2pi rotation. ax-box return: iota^4 \u2261 1."
+    }
+  ],
+  "period": 4,
+  "half_period": 2,
+  "pi_definition": "half-period of iota rotation = 2 iota-steps",
+  "pi_frequency_assignments": {
+    "pi/2": "1 iota-step (quarter-rotation, the generator)",
+    "pi": "2 iota-steps (half-rotation, iota^2 \u2261 -1)",
+    "2*pi": "4 iota-steps (full rotation, iota^4 \u2261 1, ax-box period)"
+  }
+}

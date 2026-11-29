@@ -1,0 +1,22 @@
+flowchart TD
+  GEO["Geometry (base-geometric)"]
+  PHIL["Philosophy (base-philosophic)"]
+  MGEO["Meta-Geometry (expansion)"]
+  MPHIL["Meta-Philosophy (expansion)"]
+  CENTER["Center = □ (fixed point)"]
+  DIAG1["Diagonal: Geo↔Meta-Phil (rotation-synthesis)"]
+  DIAG2["Diagonal: Phil↔Meta-Geo (closure-structural content)"]
+  RISO["Recursive Isomorphism (180° rotation)"]
+  VSM5["VSM System 5 = □"]
+  GEO -- "Edge 1: Geometric Philosophy" --> PHIL
+  PHIL -- "Edge 2: Philosophical Geometry" --> GEO
+  MGEO -- "Edge 3: Meta-Geometric Philosophy" --> MPHIL
+  MPHIL -- "Edge 4: Meta-Philosophical Geometry" --> MGEO
+  GEO -- "meta-phase rotation: geometry → meta-geometry" --> MGEO
+  PHIL -- "meta-phase rotation: philosophy → meta-philosophy" --> MPHIL
+  GEO -- "Diagonal 1: rotation-induced synthesis" --> MPHIL
+  PHIL -- "Diagonal 2: closure-structural content" --> MGEO
+  DIAG1 -- "diagonals intersect at □" --> CENTER
+  DIAG2 -- "diagonals intersect at □" --> CENTER
+  RISO -- "rotation generates structure from fixed point" --> CENTER
+  CENTER -- "center = System 5 = identity/policy" --> VSM5

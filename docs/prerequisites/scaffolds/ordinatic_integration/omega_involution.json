@@ -1,0 +1,68 @@
+{
+  "description": "\u03a9-involution: \u03a9[\u03a9[f]](m) = f(m) (W-normalized), finite N=8 verification",
+  "input_f": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "N": 8,
+  "omega_f_real": [
+    28.0,
+    -4.0,
+    -4.0,
+    -4.0,
+    -4.0,
+    -4.0,
+    -4.0,
+    -4.0
+  ],
+  "omega_f_imag": [
+    0.0,
+    9.6569,
+    4.0,
+    1.6569,
+    -0.0,
+    -1.6569,
+    -4.0,
+    -9.6569
+  ],
+  "omega_omega_f_real": [
+    -0.0,
+    8.0,
+    16.0,
+    24.0,
+    32.0,
+    40.0,
+    48.0,
+    56.0
+  ],
+  "omega_omega_f_divided_by_N": [
+    -0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0
+  ],
+  "original_f": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "involution_residual_max": 5.329070518200751e-15,
+  "involution_holds": true,
+  "ordinatic_note": "In ordimatics: W-normalization removes the /N factor. For polynomial-growth f, W(N\u00b7f(m)/N) = W(f(m)) = f(m) since f(m) finite. \u03a9-involution is FORM for polynomial-growth f.",
+  "status": "FORM for polynomial-growth f (finite verification: residual < 1e-9)"
+}

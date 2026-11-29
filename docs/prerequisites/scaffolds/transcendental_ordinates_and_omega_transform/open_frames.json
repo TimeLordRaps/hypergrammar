@@ -1,0 +1,36 @@
+[
+  {
+    "id": "OF-C52-1",
+    "statement": "Ordinatic Euler identity at = level: exp_ord(iota*pi) + 1 = 0",
+    "current_status": "congruence (\u2261) closed. = path is FRAME.",
+    "closure_criterion": "Formal derivation of exp_ord(iota*pi) as an = value in the ordinatic complex plane, deriving W(ordinatic power series at iota*pi) = -1 step by step."
+  },
+  {
+    "id": "OF-C52-2",
+    "statement": "Omega-involution: Omega[Omega[f]] = f at = level",
+    "current_status": "~ closed (structural analogy to DFT involution). FRAME.",
+    "closure_criterion": "Formal ordinatic analysis proof using exp_ord and W. This closure simultaneously closes W-uniqueness (OF-16) and hypermath criterion (c).",
+    "blocks": [
+      "OF-16 (W-uniqueness)",
+      "hypermath closure"
+    ]
+  },
+  {
+    "id": "OF-C52-3",
+    "statement": "e as Language Derivative fixed point at = level",
+    "current_status": "~ closed. FRAME.",
+    "closure_criterion": "Show the Language Derivative at omega-depth has a unique fixed point and that its W-image is e."
+  },
+  {
+    "id": "OF-C52-4",
+    "statement": "Transcendentals as ~ non-algebraic class: Lindemann-Weierstrass from ordinatics",
+    "current_status": "Structural characterization FORM at ~ level. LW theorem is FRAME.",
+    "closure_criterion": "Ordinatic proof that exp_ord(iota*alpha) for algebraic alpha \u2260 0 is a rotation-class ordimate with no =-polynomial root. Would recover Lindemann-Weierstrass as a corollary of iota-rotation irreducibility."
+  },
+  {
+    "id": "OF-C52-5",
+    "statement": "Higher Omega-transforms over omega^2, omega^omega, epsilon_0",
+    "current_status": "FRONTIER",
+    "closure_criterion": "Define Omega-transform for epsilon_0-indexed functions and show the composition of all ordinate-level Omega-transforms closes as a meta-transform at the hyperordinal level."
+  }
+]

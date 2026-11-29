@@ -1,0 +1,33 @@
+Meta-Closure: The Operator-Term Collapse [meta_closure]
+Previous: meta_topologies
+Previous signature: d02cb59635cc1f4c524d3a4c59a1d46237a54946f63c2f8f08c355654a164de5
+Deterministic seed: 381fd278811a75dda6d056dc5ad5386723588b4f98bb54825493a4bdcf382c32
+Signature: 277c15a24c663364b3a8759fb74f87e993b52fc6b863453c04ecb046487702b3
+
+Constraints:
+- □ is both term and operator: □(x) = ground self-application
+- ~ is primary (survives evanescence); = is derived (earned by closure)
+- ≡ is depth-free: same outcome regardless of path, no past presupposed
+- filtration reverses dependence: ~ ⊃ ≡ ⊃ = (built down from ~)
+- □ self-application is degenerate: inseparable, pre-topological, zero-dimensional
+
+Nodes:
+- H0: meta_closure hyperstructure (chapter)
+- H1: deterministic seed 381fd278811a (seed)
+- H2: inherits d02cb59635cc (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Meta-closure = the closure that makes closure possible.
+- Evanescence argument: presupposing = makes everything immortal → flat → nothing.
+- Historical notation: no separate operator symbol exists — □ is operator mode.
+- Dichrome arc: operator/term □ (pre-topological) → geo/phil (topological, S²) → domain.
+- Self-verification is zero-order; meta-closure is generative.
+- The fixed-point equation revised: □(□) ~ □ ~ □(□(□)).

@@ -1,0 +1,71 @@
+{
+  "description": "W-values for power sums via ordinatic residue formula W(\u03a3 n^k) = \u03b6(-k)",
+  "formula": "W(\u03a3_{n=1}^\u03c9 n^k) = -B_{k+1}/(k+1) = \u03b6(-k)",
+  "entries": [
+    {
+      "k": 0,
+      "sum": "\u03a3_{n=1}^\u03c9 n^0",
+      "B_{k+1}": "-1/2",
+      "W_value": "1/2",
+      "W_value_float": 0.5,
+      "classical_zeta": "\u03b6(0)",
+      "derivation": "Abel-Plana + ordinatic residue: W(\u03a3 n^k) = -B_{{k+1}}/(k+1)",
+      "status": "FORM"
+    },
+    {
+      "k": 1,
+      "sum": "\u03a3_{n=1}^\u03c9 n^1",
+      "B_{k+1}": "1/6",
+      "W_value": "-1/12",
+      "W_value_float": -0.08333333333333333,
+      "classical_zeta": "\u03b6(-1)",
+      "derivation": "Abel-Plana + ordinatic residue: W(\u03a3 n^k) = -B_{{k+1}}/(k+1)",
+      "status": "FORM"
+    },
+    {
+      "k": 2,
+      "sum": "\u03a3_{n=1}^\u03c9 n^2",
+      "B_{k+1}": "0",
+      "W_value": "0",
+      "W_value_float": 0.0,
+      "classical_zeta": "\u03b6(-2)",
+      "derivation": "Abel-Plana + ordinatic residue: W(\u03a3 n^k) = -B_{{k+1}}/(k+1)",
+      "status": "FORM"
+    },
+    {
+      "k": 3,
+      "sum": "\u03a3_{n=1}^\u03c9 n^3",
+      "B_{k+1}": "-1/30",
+      "W_value": "1/120",
+      "W_value_float": 0.008333333333333333,
+      "classical_zeta": "\u03b6(-3)",
+      "derivation": "Abel-Plana + ordinatic residue: W(\u03a3 n^k) = -B_{{k+1}}/(k+1)",
+      "status": "FORM"
+    },
+    {
+      "k": 4,
+      "sum": "\u03a3_{n=1}^\u03c9 n^4",
+      "B_{k+1}": "0",
+      "W_value": "0",
+      "W_value_float": 0.0,
+      "classical_zeta": "\u03b6(-4)",
+      "derivation": "Abel-Plana + ordinatic residue: W(\u03a3 n^k) = -B_{{k+1}}/(k+1)",
+      "status": "FORM"
+    },
+    {
+      "k": 5,
+      "sum": "\u03a3_{n=1}^\u03c9 n^5",
+      "B_{k+1}": "1/42",
+      "W_value": "-1/252",
+      "W_value_float": -0.003968253968253968,
+      "classical_zeta": "\u03b6(-5)",
+      "derivation": "Abel-Plana + ordinatic residue: W(\u03a3 n^k) = -B_{{k+1}}/(k+1)",
+      "status": "FORM"
+    }
+  ],
+  "w_uniqueness_status": "FORM for power-sum ordimate classes",
+  "w_t_omega_check": {
+    "claim": "W(1+2+3+...) = -1/12",
+    "verified": true
+  }
+}

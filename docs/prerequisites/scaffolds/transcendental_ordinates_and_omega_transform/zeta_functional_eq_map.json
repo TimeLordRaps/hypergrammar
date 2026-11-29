@@ -1,0 +1,31 @@
+{
+  "equation": "zeta(s) = 2^s * pi^(s-1) * sin(pi*s/2) * Gamma(1-s) * zeta(1-s)",
+  "omega_transform_reading": "The zeta functional equation IS the Omega-transform of the power-sum ordimate class, mapping from the W-spectrum side (Re(s) < 0) to the convergent side (Re(s) > 1).",
+  "factors": {
+    "2^s": {
+      "classical": "2 raised to the complex power s",
+      "omega_reading": "Depth-scaling factor: 2 distinct states at each ordimate depth (ax-diff gives binary structure: \u25a1(x) \u2260 \u25a1 means at each step there are at least 2 distinguishable ordinates)."
+    },
+    "pi^(s-1)": {
+      "classical": "pi raised to (s-1)",
+      "omega_reading": "The fundamental Omega-frequency (pi = 2 iota-steps) raised to the ordimate index s-1. Accumulates the rotation factor over s-1 ordimate steps. This is WHY pi appears: it is the fundamental frequency of the transform kernel."
+    },
+    "sin(pi*s/2)": {
+      "classical": "sine of pi*s/2",
+      "omega_reading": "Imaginary component of the iota-rotation at angle pi*s/2. sin = Im(exp(i*theta)) = projection of the \u03b9-rotation onto the imaginary axis. At s = -1: sin(-pi/2) = -1. At s = 0: sin(0) = 0. At s = 1: sin(pi/2) = 1."
+    },
+    "Gamma(1-s)": {
+      "classical": "Gamma function at 1-s",
+      "omega_reading": "Continuation capacity weight at ordimate 1-s: Gamma counts the number of depth-weighted derivation chains at each ordimate level. CC(1-s) ~ Gamma(1-s) in the ordinatic reading."
+    },
+    "zeta(1-s)": {
+      "classical": "Riemann zeta at 1-s",
+      "omega_reading": "Input function (W-spectrum side): the ordinatic power-sum at depth 1-s. This is the f(n) of the Omega-transform, evaluated at ordimate depth 1-s."
+    },
+    "zeta(s)": {
+      "classical": "Riemann zeta at s",
+      "omega_reading": "Output function (frequency side): the Omega-transform of the input, evaluated at frequency ordimate s."
+    }
+  },
+  "closure_status": "~ closed. = derivation requires full ordinatic analysis calculus (FRAME)."
+}

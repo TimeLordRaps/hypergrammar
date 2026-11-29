@@ -1,0 +1,32 @@
+The Geometric-Philosophic Connectome [geometric_philosophic_connectome]
+Previous: meta_philosophy
+Previous signature: 57ee71de1a438a13aaa3a41ae9d4498a972ea9fe5cf7b3c6bc38d7c02ece5935
+Deterministic seed: 93f9a4060775c4db35ada0a1e0aa34af6d6858dffe537d69cbe89e920788a4a1
+Signature: 810f3af3586488a57e05495403faffdacf3c4fb49dcafcc4da970afeaa435261
+
+Constraints:
+- four corners: geometry, philosophy, meta-geometry, meta-philosophy
+- four edges: directed reasoning relationships between adjacent corners
+- two diagonals: Kant (geo↔meta-phil), Gödel (phil↔meta-geo)
+- center = □: fixed point where all four corners are indistinguishable
+- recursive isomorphism: 180° rotation generates the structure, ax-loop
+
+Nodes:
+- H0: geometric_philosophic_connectome hyperstructure (chapter)
+- H1: deterministic seed 93f9a4060775 (seed)
+- H2: inherits 57ee71de1a43 (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- First irreducibly 2-dimensional structure in the prerequisites.
+- VSM mapping: corners=System 1, edges=System 2, diagonals=System 3, meta-edge=System 4, center=System 5.
+- Physical frame: recursive isomorphism (two systems, structural mapping).
+- Abstract frame: self-isomorphism (one system, rotation).
+- The two frames are ~-related but not =-related or ≡-related.

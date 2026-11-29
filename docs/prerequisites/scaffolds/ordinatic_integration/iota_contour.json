@@ -1,0 +1,41 @@
+{
+  "description": "C_\u03b9: the 4-step \u03b9-rotation cycle as a closed ordinatic contour",
+  "steps": [
+    {
+      "j": 0,
+      "iota_j": "1",
+      "iota_j+1": "\u03b9",
+      "step_diff_real": -1,
+      "step_diff_imag": 1
+    },
+    {
+      "j": 1,
+      "iota_j": "\u03b9",
+      "iota_j+1": "-1",
+      "step_diff_real": -1,
+      "step_diff_imag": -1
+    },
+    {
+      "j": 2,
+      "iota_j": "-1",
+      "iota_j+1": "-\u03b9",
+      "step_diff_real": 1,
+      "step_diff_imag": -1
+    },
+    {
+      "j": 3,
+      "iota_j": "-\u03b9",
+      "iota_j+1": "1",
+      "step_diff_real": 1,
+      "step_diff_imag": 1
+    }
+  ],
+  "total_displacement": {
+    "real": 0,
+    "imag": 0
+  },
+  "closed": true,
+  "number_of_steps": 4,
+  "ax_box_witness": "\u03b9^4 \u2261 1  [4 applications of +\u03b9 return to ground]",
+  "status": "FORM"
+}

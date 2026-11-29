@@ -1,0 +1,28 @@
+Transframe Ontology Scaffold [transframe_ontology]
+Previous: recursive_now_frame_expanded
+Previous signature: 180c5539075af0734222108325d54b4c77eca7498786f53b9b77900d4e0ea32b
+Deterministic seed: dbcf90f71b69fd6af18d3d3ede1820254aae924d64c66fc3b9cd84510307b024
+Signature: 401d3aa271ce7303361b632d8a65184f3164d08e33c79fda92cde66b3c537a8d
+
+Constraints:
+- now-frame accessibility boundary
+- global transframe movement requirement
+- recursive self-embedding admissibility
+- non-local interpolation restriction
+
+Nodes:
+- H0: transframe_ontology hyperstructure (chapter)
+- H1: deterministic seed dbcf90f71b69 (seed)
+- H2: inherits 180c5539075a (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Deterministically links from recursive_now_frame_expanded via signature inheritance.
+- Sets ontology manifold for corrective_time_syntropy corrective-time scaffolding.

@@ -1,0 +1,28 @@
+Mensaclaused Metaretrocausality Scaffold [mensaclaused_metaretrocausality]
+Previous: corrective_time_syntropy
+Previous signature: 25d9899fab6f42cb1e44286274d04dbdb8c8a85c3bf992f5ac42c3725157fadc
+Deterministic seed: f1c597c6e536948f428df4ec8c5808cea678ffdbcfadb5df84a2d6b852968d8d
+Signature: f0d2b7c65e6e66381c04b586835c4851ca7d3bb210492e324fb75061c0ff66d1
+
+Constraints:
+- clausal corrective targeting
+- trace / ideal / resolver separation
+- parity-of-self persistence constraint
+- consistency-over-forecast evaluation
+
+Nodes:
+- H0: mensaclaused_metaretrocausality hyperstructure (chapter)
+- H1: deterministic seed f1c597c6e536 (seed)
+- H2: inherits 25d9899fab6f (link)
+- H3: constraint manifold (constraint)
+- H4: future scaffold anchor (anchor)
+
+Edges:
+- H2 --[grounds]--> H0
+- H1 --[deterministically instantiates]--> H0
+- H0 --[encodes]--> H3
+- H3 --[provides coherent links for]--> H4
+
+Notes:
+- Deterministically extends corrective_time_syntropy syntropic manifold.
+- Acts as computable precursor for necessity constraint extraction in necessity_constraint_form.

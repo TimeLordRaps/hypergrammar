@@ -1,0 +1,71 @@
+{
+  "chapter_id": "topology",
+  "chapter_title": "Topology",
+  "previous_chapter_id": "geometric_philosophic_connectome",
+  "previous_signature": "810f3af3586488a57e05495403faffdacf3c4fb49dcafcc4da970afeaa435261",
+  "deterministic_seed": "f75439d1b394ce398eae2f46006ca74062a5082fa81cf39763047606f311d238",
+  "constraints": [
+    "topology = properties preserved under continuous deformation (no tearing, no gluing)",
+    "three axioms: empty/whole open, arbitrary unions open, finite intersections open",
+    "homeomorphism = topological equivalence; invariants = genus, π₁, χ, dimension",
+    "hierarchy: Set ⊃ Topology ⊃ Differential ⊃ Metric ⊃ Geometry",
+    "similarity ~ is the topological relation: neighborhoods, not distances"
+  ],
+  "nodes": [
+    {
+      "key": "H0",
+      "label": "topology hyperstructure",
+      "kind": "chapter"
+    },
+    {
+      "key": "H1",
+      "label": "deterministic seed f75439d1b394",
+      "kind": "seed"
+    },
+    {
+      "key": "H2",
+      "label": "inherits 810f3af35864",
+      "kind": "link"
+    },
+    {
+      "key": "H3",
+      "label": "constraint manifold",
+      "kind": "constraint"
+    },
+    {
+      "key": "H4",
+      "label": "future scaffold anchor",
+      "kind": "anchor"
+    }
+  ],
+  "edges": [
+    {
+      "source": "H2",
+      "target": "H0",
+      "relation": "grounds"
+    },
+    {
+      "source": "H1",
+      "target": "H0",
+      "relation": "deterministically instantiates"
+    },
+    {
+      "source": "H0",
+      "target": "H3",
+      "relation": "encodes"
+    },
+    {
+      "source": "H3",
+      "target": "H4",
+      "relation": "provides coherent links for"
+    }
+  ],
+  "notes": [
+    "Base formalism for meta-topologies (meta_topologies). Must precede, not follow.",
+    "Topology was implicitly present from fixed_point_and_loop_operator: the loop □→□(□)→□(□(□))~□ is topological.",
+    "The filtration = ⊂ ≡ ⊂ ~ recapitulates Set⊃Topology⊃...⊃Geometry in reverse.",
+    "Classification of surfaces: genus determines closed orientable surface type.",
+    "Classification of derivations: closed (loop), open (curve), oscillating (paradox)."
+  ],
+  "signature": "ec36112bc323471748d44e374cf2b59c9a129d8fa014e250120dafbe0bde8c1a"
+}
