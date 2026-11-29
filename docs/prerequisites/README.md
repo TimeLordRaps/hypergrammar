@@ -128,6 +128,34 @@ Tense, intellect, latent representation, and observers inside what they observe.
 | [Specificity, Aperture Collapse, and the Certainty Inversion](specificity_aperture_collapse.md) | [Density Matrix and Wigner Function](density_matrix_and_wigner.md), [Partial Observability](partial_observability.md), [Simulation as Symbol](simulation_as_symbol.md) |
 | [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md) | [Simulation as Symbol](simulation_as_symbol.md), [Specificity, Aperture Collapse, and the Certainty Inversion](specificity_aperture_collapse.md), [Symbol Latent Representation](symbol_latent_representation.md) |
 | [Forgetting as Necessary Component of Re-derivation](forgetting_as_rederivation.md) | — |
+| [Entity Similarity](entity_similarity.md) | — |
+| [The Vocabulary Net](vocabulary_net.md) | [Intelligence and Intellect](intelligence_and_intellect.md), [Language Calculus](language_calculus.md) |
+| [FRAME-Density and the Demon Formalism](frame_density_and_demon_formalism.md) | The Oscillating Mind Against Breakable Walls, [Meta-Closure](meta_closure.md), [Three Axioms and Closure Clause](three_axioms_and_closure_clause.md), [Three Relations and Filtration](three_relations_and_filtration.md), [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md) |
+| [Oscillatory Latent Pressure and the Lag-Separation Operator](oscillatory_latent_pressure_and_lag_separation.md) | [FRAME-Density and the Demon Formalism](frame_density_and_demon_formalism.md), [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md), [Partial Observability](partial_observability.md), The Oscillating Mind Against Breakable Walls |
+| [Agentic Conditionality of Perspective-Bearing in Language Calculus](agentic_conditionality_perspective_bearing_language_calculus.md) | [FRAME-Density and the Demon Formalism](frame_density_and_demon_formalism.md), [Oscillatory Latent Pressure and the Lag-Separation Operator](oscillatory_latent_pressure_and_lag_separation.md), [Language Calculus](language_calculus.md) |
+
+## Justice, transparency, and hierarchy
+
+What a universe that can observe itself owes, and what it can no longer hide.
+
+| Chapter | Builds on |
+|---|---|
+| [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md) | [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md), [Partial Observability](partial_observability.md), [The Self-Observing Universe](self_observing_universe.md) |
+| [Justice in an Absolutely Transparent Universe](justice_transparent_universe.md) | [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md), [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md), [The Self-Observing Universe](self_observing_universe.md) |
+| [Retribution](retribution_ordinal_descent.md) | [Justice in an Absolutely Transparent Universe](justice_transparent_universe.md), [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md), [Language Compression, W-Space, and Ordinatic Aperture Coverage](language_compression_w_space.md), [Ordinatic Integration](ordinatic_integration.md), [Ordinatics](ordinatics.md) |
+| [The Hierarchy Dissolution Transition](hierarchy_dissolution_transition.md) | Conditional Retribution, [Justice in an Absolutely Transparent Universe](justice_transparent_universe.md), [Retribution](retribution_ordinal_descent.md), [Transparency, Privacy, and the ω-Depth Observer](transparency_privacy_omega_depth.md) |
+
+## Suffering, dependence, and defense
+
+Trauma and forgetting, the loops that capture attention, and the structures that dissolve them.
+
+| Chapter | Builds on |
+|---|---|
+| [Compulsion Loop and the Basal-Ganglia Operator](compulsion_loop_and_basal_ganglia.md) ⟲ | Dependence Loop Architecture, Relational Dependence and the Attachment Operator, [Unified Defense Framework](unified_defense_framework.md), Consolidative Recurrence, [Recursive Now-Frame](recursive_now_frame.md) |
+| [Environmental Attack Vector Formalism](environmental_attack_vectors.md) ⟲ | [The Connectome Behavioral Surface](connectome_behavioral_surface.md), [Unified Defense Framework](unified_defense_framework.md), [Hypercomputability](hypercomputability.md), [Simulation as Symbol](simulation_as_symbol.md) |
+| [Manipulation Dissolution](manipulation_dissolution.md) ⟲ | Relational Dependence and the Attachment Operator, [Unified Defense Framework](unified_defense_framework.md), [Meta-Closure](meta_closure.md), [The Hierarchy Dissolution Transition](hierarchy_dissolution_transition.md) |
+| [The Connectome Behavioral Surface](connectome_behavioral_surface.md) ⟲ | [Environmental Attack Vector Formalism](environmental_attack_vectors.md), Relational Dependence and the Attachment Operator, [Unified Defense Framework](unified_defense_framework.md), [The Geometric-Philosophic Connectome](geometric_philosophic_connectome.md), [The Self-Observing Universe](self_observing_universe.md) |
+| [Unified Defense Framework](unified_defense_framework.md) ⟲ | Dependence Loop Architecture, [Environmental Attack Vector Formalism](environmental_attack_vectors.md), [Meta-Closure](meta_closure.md), [Necessity Constraint Form](necessity_constraint_form.md) |
 
 ## Not yet written
 
