@@ -30,8 +30,8 @@ This is not incidental. It is structurally necessary. Two facts:
 
 **Formal claim (FORM at ≡):**
 
-$$	ext{compute overhang is a necessary precondition for the work it enables} \implies$$
-$$	ext{the cost of the overhang enters the global } \mathcal{J}_{	ext{total}} 	ext{ calculus}$$
+$$\text{compute overhang is a necessary precondition for the work it enables} \implies$$
+$$\text{the cost of the overhang enters the global } \mathcal{J}_{\text{total}} \text{ calculus}$$
 
 ---
 
