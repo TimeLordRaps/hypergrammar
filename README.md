@@ -110,3 +110,5 @@ This repo is meant to be consumable publicly:
 - source-trail accountability is embedded in generated metadata.
 
 That combination is the baseline publication contract for hypergrammar.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
