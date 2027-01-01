@@ -112,9 +112,9 @@ For repository-level semantic consistency:
 
 For context lineage:
 
-- [symbolic-satisfaction README](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/README.md)
-- [symbolic-satisfaction-1 SAFETY_BRIEF](https://github.com/TimeLordRaps/symbolic-satisfaction-1/blob/main/SAFETY_BRIEF.md)
-- [satisfaction-suffices docs/index](https://github.com/TimeLordRaps/satisfaction-suffices/blob/main/docs/index.md)
+- `symbolic-satisfaction` `README.md` (private repository)
+- `symbolic-satisfaction-1` `SAFETY_BRIEF.md` (unavailable publicly)
+- `satisfaction-suffices` `docs/index.md` (unavailable publicly)
 
 ## Handoff to [Expanded Recursive Now-Frame](recursive_now_frame_expanded.md)
 

@@ -47,17 +47,17 @@ See the formal loop statement in [The Hypergrammar (not the grammar type ladder)
 
 The sibling lineage provides context for **structural** versus **behavioral** framing:
 
-- `symbolic-satisfaction`
-  - [README](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/README.md)
-  - [APROLOGOS](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/APROLOGOS.md)
-  - [FRAME](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/FRAME.md)
-  - [REDEFINITIONS](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/REDEFINITIONS.md)
-- `symbolic-satisfaction-1`
-  - [README](https://github.com/TimeLordRaps/symbolic-satisfaction-1/blob/main/README.md)
-  - [SAFETY_BRIEF](https://github.com/TimeLordRaps/symbolic-satisfaction-1/blob/main/SAFETY_BRIEF.md)
-- `satisfaction-suffices`
-  - [README](https://github.com/TimeLordRaps/satisfaction-suffices/blob/main/README.md)
-  - [docs/index](https://github.com/TimeLordRaps/satisfaction-suffices/blob/main/docs/index.md)
+- `symbolic-satisfaction` (private repository)
+  - `README.md`
+  - `APROLOGOS.md`
+  - `FRAME.md`
+  - `REDEFINITIONS.md`
+- `symbolic-satisfaction-1` (unavailable publicly)
+  - `README.md`
+  - `SAFETY_BRIEF.md`
+- `satisfaction-suffices` (unavailable publicly)
+  - `README.md`
+  - `docs/index.md`
 
 These are useful for prerequisite readers because they show the same recurring move: move from preference-level guidance to structure-level guarantees.
 
@@ -65,14 +65,14 @@ These are useful for prerequisite readers because they show the same recurring m
 
 ### “Frame” is overloaded across projects
 
-- In `symbolic-satisfaction`, [FRAME.md](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/FRAME.md) treats frame in a structural-existence sense (`E ≠ 0` framing language).
+- In `symbolic-satisfaction`, `FRAME.md` treats frame in a structural-existence sense (`E ≠ 0` framing language).
 - In `hypergrammar`, [Continuation](../../AGENTS.md#continuation) uses frame for an unclosed derivation state.
 
 When writing or teaching, name which frame is meant each time.
 
 ### Similarity symbol alignment
 
-- `symbolic-satisfaction-1` uses `~` in its own continuation/universality framing (see [README](https://github.com/TimeLordRaps/symbolic-satisfaction-1/blob/main/README.md) and [SAFETY_BRIEF](https://github.com/TimeLordRaps/symbolic-satisfaction-1/blob/main/SAFETY_BRIEF.md)).
+- `symbolic-satisfaction-1` uses `~` in its own continuation/universality framing (see `README.md` and `SAFETY_BRIEF.md`).
 - `hypergrammar` defines `~` in [Concepts](../../AGENTS.md#concepts) as non-empty overlap of continuation capacity.
 
 They are adjacent ideas, but not automatically identical definitions; preserve local definitions when switching contexts.
@@ -94,7 +94,7 @@ Each claim below includes direct trace links.
 6. **Proof-chain file semantics (`.hg`)**
    - Source: [File Format](../../AGENTS.md#file-format)
 7. **Structural-vs-behavioral lineage context**
-   - Sources: [symbolic-satisfaction README](https://github.com/TimeLordRaps/symbolic-satisfaction/blob/main/README.md), [symbolic-satisfaction-1 SAFETY_BRIEF](https://github.com/TimeLordRaps/symbolic-satisfaction-1/blob/main/SAFETY_BRIEF.md), [satisfaction-suffices docs/index](https://github.com/TimeLordRaps/satisfaction-suffices/blob/main/docs/index.md)
+   - Sources: `symbolic-satisfaction` `README.md`, `symbolic-satisfaction-1` `SAFETY_BRIEF.md`, `satisfaction-suffices` `docs/index.md`
 
 ## Practical reading sequence
 
